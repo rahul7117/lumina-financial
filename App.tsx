@@ -37,7 +37,7 @@ const App: React.FC = () => {
           <div className="flex flex-col items-center justify-center h-[70vh] text-center space-y-8 animate-in fade-in duration-700">
             <div className="relative">
               <div className="absolute inset-0 bg-blue-500/20 blur-3xl rounded-full"></div>
-              <h1 className="relative text-5xl md:text-7xl font-bold tracking-tighter bg-gradient-to-b from-white to-zinc-500 bg-clip-text text-transparent">
+              <h1 className="relative text-5xl md:text-7xl font-bold tracking-tighter text-white">
                 Market Intelligence<br/>Reimagined.
               </h1>
             </div>
